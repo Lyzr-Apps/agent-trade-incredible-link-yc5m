@@ -1,0 +1,54 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "stock_rec_agent",
+        "type": "Agent",
+        "label": "Stock Recommendation Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699954662443fd6bb156f612",
+        "provider": "perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "id": "rec_review_agent",
+        "type": "Agent",
+        "label": "Recommendation Review Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699954667929f75fa2684d98",
+        "provider": "openai",
+        "model": "gpt-4.1"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Response Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "stock_rec_agent"
+      },
+      {
+        "source": "input_node",
+        "target": "rec_review_agent"
+      },
+      {
+        "source": "stock_rec_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "rec_review_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

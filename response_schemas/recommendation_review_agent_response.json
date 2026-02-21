@@ -1,0 +1,44 @@
+{
+  "agent_name": "Recommendation Review Agent",
+  "agent_id": "699954667929f75fa2684d98",
+  "description": "Analyzes past recommendation history stored in the app, summarizes win/loss ratios, average R:R achieved, best-performing setup types, and provides performance insights to help the trader refine strategy.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_recommendations": "number",
+    "win_count": "number",
+    "loss_count": "number",
+    "win_rate": "string",
+    "average_rr": "string",
+    "best_setup_type": "string",
+    "worst_setup_type": "string",
+    "direction_analysis": "string",
+    "confidence_accuracy": "string",
+    "performance_rating": "string",
+    "executive_summary": "string",
+    "top_improvements": [
+      "string"
+    ],
+    "detailed_insights": "string",
+    "streak_data": "string"
+  },
+  "example_response": {
+    "total_recommendations": 0,
+    "win_count": 0,
+    "loss_count": 0,
+    "win_rate": "Win rate as percentage string",
+    "average_rr": "Average risk-reward ratio achieved",
+    "best_setup_type": "Most successful setup type",
+    "worst_setup_type": "Least successful setup type",
+    "direction_analysis": "Analysis of long vs short performance",
+    "confidence_accuracy": "How accurate different confidence levels have been",
+    "performance_rating": "Overall performance rating",
+    "executive_summary": "Concise summary of overall performance",
+    "top_improvements": [
+      "sample string"
+    ],
+    "detailed_insights": "Detailed analysis and patterns observed",
+    "streak_data": "Current and best winning/losing streaks"
+  }
+}

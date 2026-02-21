@@ -1,0 +1,48 @@
+{
+  "agent_name": "Stock Recommendation Agent",
+  "agent_id": "699954662443fd6bb156f612",
+  "description": "Fetches real-time stock data (price, VWAP, RSI, MACD, EMA, volume, sector strength, index direction) via web search. Identifies top 3 intraday momentum stocks, confirms setups using the defined analysis framework, and outputs structured recommendations with entry, SL, targets, R:R, confidence, and reasoning. Filters based on user's risk profile.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_index": "string",
+    "index_trend": "string",
+    "market_status": "string",
+    "session_info": "string",
+    "recommendations": [
+      {
+        "stock_name": "string",
+        "direction": "string",
+        "entry_price": "string",
+        "stop_loss": "string",
+        "target_1": "string",
+        "target_2": "string",
+        "risk_reward_ratio": "string",
+        "confidence": "string",
+        "setup_type": "string",
+        "reasoning": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "market_index": "Current market index name and value",
+    "index_trend": "Overall market trend direction",
+    "market_status": "Whether market is open or closed",
+    "session_info": "Current trading session information",
+    "recommendations": [
+      {
+        "stock_name": "Stock name with ticker",
+        "direction": "Trade direction",
+        "entry_price": "Entry price level",
+        "stop_loss": "Stop loss level",
+        "target_1": "First target price",
+        "target_2": "Second/extended target price",
+        "risk_reward_ratio": "Risk to reward ratio",
+        "confidence": "Confidence level",
+        "setup_type": "Type of trading setup identified",
+        "reasoning": "Technical reasoning for the recommendation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "stock_recommendation_agent": {
+      "agent_id": "699954662443fd6bb156f612",
+      "name": "Stock Recommendation Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "recommendation_review_agent": {
+      "agent_id": "699954667929f75fa2684d98",
+      "name": "Recommendation Review Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}
